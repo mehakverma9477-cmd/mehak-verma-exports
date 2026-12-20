@@ -1,0 +1,45 @@
+# MVIE Global (Mehak Verma International Enterprises)
+
+> Indian export house in SAS Nagar (Mohali), Punjab, supplying coco peat (coir pith blocks, bricks, grow bags, husk chips), hand-poured candles and ceramic tableware to importers, garden centres and home stores worldwide. Prices are quoted per order; samples are available on request; goods ship by sea or air from India.
+
+- Website languages: English, Spanish, French, German, Arabic
+- Contact: exports@example.com, +91 172 000 0000 (WhatsApp +91 172 000 0000)
+- Payment: advance by bank transfer and balance against the shipping documents; letter of credit at sight for large orders; samples paid in advance by bank transfer
+- Documents: commercial invoice, packing list, certificate of origin, phytosanitary certificate for coco peat
+
+## Product lines
+- [Coco peat](https://mvieglobal.com/products/coco-peat/): Coir pith growing media for nurseries, greenhouses and garden retail. Made in Pollachi and Thoothukudi, Tamil Nadu, India. HS 5305.00 (to be verified).
+- [Candles](https://mvieglobal.com/products/candles/): Hand-poured soy jar candles, pillars, tealights and gift sets. Made in SAS Nagar (Mohali), Punjab, India. HS 3406.00 (to be verified).
+- [Ceramic products](https://mvieglobal.com/products/ceramics/): Ceramic dinnerware, mugs, bowls and serving platters with food-safe glazes. Made in Khurja, Uttar Pradesh, India. HS 6912.00 (to be verified).
+
+## Products
+- [Coco peat 5 kg block](https://mvieglobal.com/products/coco-peat/coco-peat-5kg-block/): A 5 kg compressed block of aged, washed coco peat that expands to about 70 litres of ready-to-use growing media. Lead time 15 to 25 days after order confirmation and advance payment. Price on request.
+- [Coco peat 650 g brick](https://mvieglobal.com/products/coco-peat/coco-peat-650g-brick/): A 650 g brick of washed coco peat for home gardeners, garden centres and online retailers. Lead time 15 to 25 days; add 10 days for printed retail packs. Price on request.
+- [Coco peat grow bag](https://mvieglobal.com/products/coco-peat/coco-grow-bag/): UV-stabilised grow bags filled with buffered coco peat and chips, delivered flat and opened with water on site. Lead time 25 to 35 days after approval of the bag print and specification. Price on request.
+- [Coco husk chips 5 kg block](https://mvieglobal.com/products/coco-peat/coco-husk-chips-5kg/): Washed coconut husk chips in 6–12 mm or 12–25 mm sizes, compressed into 5 kg blocks. Lead time 20 to 30 days after order confirmation. Price on request.
+- [Soy wax jar candle, 200 g](https://mvieglobal.com/products/candles/soy-jar-candle/): A 200 g soy wax candle with a cotton wick in a reusable amber glass jar, in three fragrances or unscented. Lead time 20 to 30 days; add 10 days for custom labels. Price on request.
+- [Unscented pillar candles](https://mvieglobal.com/products/candles/pillar-candle/): Smooth ivory pillar candles, 7.5 cm wide, in 10, 15 and 22.5 cm heights, with drip-less burn. Lead time 20 to 30 days after order confirmation. Price on request.
+- [Tealight candles, pack of 50](https://mvieglobal.com/products/candles/tealight-pack/): Packs of 50 unscented tealights in aluminium or clear cups, burning about 4 to 5 hours each. Lead time 15 to 25 days after order confirmation. Price on request.
+- [Scented candle gift set](https://mvieglobal.com/products/candles/scented-gift-set/): A gift box of three soy candles in tins, one of each house fragrance, with a printed fragrance card. Lead time 25 to 35 days; add 10 days for a custom printed box. Price on request.
+- [Ceramic dinner set, 16 pieces](https://mvieglobal.com/products/ceramics/ceramic-dinner-set/): A 16-piece ceramic dinner set for four people: dinner plates, side plates, bowls and mugs, in forest green, indigo or sand white. Lead time 35 to 45 days after order confirmation. Price on request.
+- [Ceramic mug, 350 ml](https://mvieglobal.com/products/ceramics/ceramic-mug/): A 350 ml ceramic mug with a two-tone glaze that shows the speckled clay at the base. Lead time 30 to 40 days; add 7 days for logo printing. Price on request.
+- [Ceramic bowl set of 4](https://mvieglobal.com/products/ceramics/ceramic-bowl-set/): Four 15 cm ceramic bowls, 500 ml each, in reactive glazes that make every bowl slightly different. Lead time 30 to 40 days after order confirmation. Price on request.
+- [Ceramic serving platter, 35 cm](https://mvieglobal.com/products/ceramics/ceramic-serving-platter/): A 35 cm glazed ceramic platter for serving, in two finishes. Lead time 30 to 40 days after order confirmation. Price on request.
+
+## Buying
+- [Request a quote](https://mvieglobal.com/quote/): build a quote list and choose your quote currency
+- [Trade terms](https://mvieglobal.com/trade-terms/): payment terms, bank transfer, shipping options, delivery times by country
+- [FAQ](https://mvieglobal.com/faq/): MOQs, samples, payment, lead times, private label, documents
+- [Trust and certificates](https://mvieglobal.com/trust/): registrations (IEC, GSTIN, RCMC), quality checks, certificates
+- [Contact](https://mvieglobal.com/contact/)
+
+## Optional
+- [Full catalogue as text](https://mvieglobal.com/llms-full.txt)
+- [privacy](https://mvieglobal.com/legal/privacy/)
+- [terms](https://mvieglobal.com/legal/terms/)
+- [shipping policy](https://mvieglobal.com/legal/shipping-policy/)
+- [cancellation](https://mvieglobal.com/legal/cancellation/)
+- [returns and refunds](https://mvieglobal.com/legal/returns-and-refunds/)
+- [grievance](https://mvieglobal.com/legal/grievance/)
+- [cookies](https://mvieglobal.com/legal/cookies/)
+- [dispute resolution](https://mvieglobal.com/legal/dispute-resolution/)
