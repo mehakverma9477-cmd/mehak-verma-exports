@@ -1,0 +1,15 @@
+# Search engines and AI assistants are welcome to read and cite this site.
+User-agent: *
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /print/
+
+Sitemap: https://mvieglobal.com/sitemap.xml
